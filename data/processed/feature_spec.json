@@ -1,0 +1,22 @@
+{
+  "target": "Weekly_Sales",
+  "features": [
+    "Month",
+    "Day",
+    "WeekOfYear",
+    "weeks_since_start",
+    "is_superbowl",
+    "is_laborday",
+    "is_thanksgiving",
+    "is_christmas",
+    "is_pre_christmas_1",
+    "is_pre_christmas_2",
+    "store_avg_sales",
+    "store_recent_avg",
+    "store_week_index"
+  ],
+  "horizon_weeks": 156,
+  "validation_start": "2021-11-05",
+  "forecast_start": "2022-11-04",
+  "forecast_end": "2025-10-24"
+}
